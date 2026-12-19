@@ -7,15 +7,15 @@
 Summary:	X.org documentation
 Summary(pl.UTF-8):	Dokumentacja X.org
 Name:		xorg-docs
-Version:	1.7.3
+Version:	1.7.4
 Release:	1
 License:	MIT
 Group:		Documentation
 Source0:	https://xorg.freedesktop.org/releases/individual/doc/%{name}-%{version}.tar.xz
-# Source0-md5:	47399839f7f6cfb0c50610bad14eb4a9
+# Source0-md5:	d66e743c13da65f0a96465373c4496e6
 URL:		https://xorg.freedesktop.org/
 BuildRequires:	autoconf >= 2.60
-BuildRequires:	automake
+BuildRequires:	automake >= 1:1.11
 BuildRequires:	docbook-dtd43-xml
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xmlto >= 0.0.22
